@@ -1,0 +1,61 @@
+@media(max-width:768px){
+
+
+    .app{
+
+        width:100%;
+
+        padding:20px;
+
+    }
+
+
+
+    .input-box{
+
+        flex-direction:column;
+
+    }
+
+
+
+    input,
+    select,
+    button{
+
+        width:100%;
+
+    }
+
+
+
+    .stats{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+
+    .task-card{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+
+
+    .actions{
+
+        width:100%;
+
+    }
+
+
+}

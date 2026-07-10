@@ -1,0 +1,309 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+
+}
+
+
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+
+
+
+.app{
+
+    width:900px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,0.3);
+
+}
+
+
+
+h1{
+
+    text-align:center;
+
+    color:#6a11cb;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+.input-box{
+
+    display:flex;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+
+input,
+select{
+
+    padding:12px;
+
+    border-radius:12px;
+
+    border:2px solid #ddd;
+
+    outline:none;
+
+}
+
+
+
+#taskInput{
+
+    flex:1;
+
+}
+
+
+
+
+
+button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#6a11cb;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+.stats{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    margin:25px 0;
+
+}
+
+
+
+.stats div{
+
+    background:#f3e8ff;
+
+    padding:15px 25px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+
+
+#taskList{
+
+    list-style:none;
+
+    margin-top:20px;
+
+}
+
+
+
+
+.task-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#f8f9fa;
+
+    padding:20px;
+
+    margin-bottom:15px;
+
+    border-radius:18px;
+
+    box-shadow:
+    0 5px 15px #ddd;
+
+}
+
+
+
+
+
+.task-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+
+.task-info h3{
+
+    color:#333;
+
+}
+
+
+
+.task-info p{
+
+    color:#777;
+
+}
+
+
+
+.priority{
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    color:white;
+
+    font-size:12px;
+
+}
+
+
+
+.High{
+
+    background:#ff4757;
+
+}
+
+
+
+.Medium{
+
+    background:#ffa502;
+
+}
+
+
+
+.Low{
+
+    background:#2ed573;
+
+}
+
+
+
+
+
+.done h3{
+
+    text-decoration:line-through;
+
+    opacity:.5;
+
+}
+
+
+
+.actions button{
+
+    margin-left:8px;
+
+}
+
+
+
+.delete-btn{
+
+    background:#ff1744;
+
+}
+
+
+
+.edit-btn{
+
+    background:#0097e6;
+
+}
+
+
+
+#clearBtn{
+
+    width:100%;
+
+    background:#ff4757;
+
+    margin-top:20px;
+
+}

@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "title": "Complete JavaScript Project",
+        "dueDate": "2026-07-15",
+        "priority": "High",
+        "completed": false
+    },
+
+    {
+        "id": 2,
+        "title": "Study Database Concepts",
+        "dueDate": "2026-07-20",
+        "priority": "Medium",
+        "completed": true
+    },
+
+    {
+        "id": 3,
+        "title": "Practice Coding",
+        "dueDate": "2026-07-25",
+        "priority": "Low",
+        "completed": false
+    }
+]
